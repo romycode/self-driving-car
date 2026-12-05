@@ -1,0 +1,67 @@
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    height: 100vh;
+    height: 100dvh;
+    background: #2b2b2b;
+    color: #eee;
+    font: 13px/1.35 system-ui, sans-serif;
+    display: flex;
+    justify-content: center;
+    overflow: hidden;
+}
+
+#carCanvas {
+    background: lightgray;
+    height: 100%;
+    flex: 0 0 auto;
+}
+
+#panel {
+    width: 320px;
+    max-width: calc(100vw - 180px);
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 6px;
+    overflow-y: auto;
+}
+
+#networkCanvas {
+    background: black;
+    width: 100%;
+    flex: 0 0 auto;
+    border-radius: 6px;
+}
+
+#lossCanvas {
+    width: 100%;
+    height: 70px;
+    background: #111;
+    border-radius: 6px;
+    flex: 0 0 auto;
+}
+
+#stats div { display: flex; justify-content: space-between; gap: 8px; }
+#stats b { font-variant-numeric: tabular-nums; }
+
+#buttons { display: flex; flex-wrap: wrap; gap: 4px; }
+
+button {
+    border: none;
+    border-radius: 6px;
+    padding: 7px 9px;
+    background: #444;
+    color: #eee;
+    font: inherit;
+    cursor: pointer;
+}
+button:active { background: #2a5bd7; }
+
+#check {
+    margin: 0;
+    white-space: pre-wrap;
+    font-size: 11px;
+    color: #bdf;
+}

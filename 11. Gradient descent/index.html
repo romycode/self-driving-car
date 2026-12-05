@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Self-driving car · descenso por gradiente</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <canvas id="carCanvas"></canvas>
+    <div id="panel">
+        <canvas id="networkCanvas"></canvas>
+        <div id="stats"></div>
+        <canvas id="lossCanvas"></canvas>
+        <div id="buttons">
+            <button id="modeBtn" title="Quién conduce">auto</button>
+            <button id="speedBtn" title="Velocidad de simulación">x1</button>
+            <button id="checkBtn" title="Comparar backprop con la derivada a lo bruto">🔍 derivadas</button>
+            <button id="saveBtn" title="Guardar cerebro">💾</button>
+            <button id="resetBtn" title="Empezar de cero">🗑️</button>
+        </div>
+        <pre id="check"></pre>
+    </div>
+    <script src="utils.js"></script>
+    <script src="road.js"></script>
+    <script src="sensor.js"></script>
+    <script src="car.js"></script>
+    <script src="network.js"></script>
+    <script src="traffic.js"></script>
+    <script src="teacher.js"></script>
+    <script src="sim.js"></script>
+    <script src="visualizer.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>

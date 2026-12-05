@@ -17,3 +17,7 @@ The code will appear as the course progresses and will be divided into parts as 
   8. Optimizing neural networks
   9. Fine-tuning
   10. Live stream variant
+
+## 11. Gradient descent (fork)
+
+Extra folder: the network learns with backpropagation (written by hand, no libraries) by imitating an A* teacher on random traffic. See [`11. Gradient descent/README.md`](<11. Gradient descent/README.md>) (in Spanish).
